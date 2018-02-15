@@ -1,0 +1,1 @@
+* Django's database abstraction layer implements a many-to-many relationship by implicitly constructing a [junction table](https://en.wikipedia.org/wiki/Associative_entity). For this project we need to have all junction tables explicit in the models.
