@@ -1,0 +1,5 @@
+My 'Add another' functionality in a nutshell:
+
+In the form of a model X that has a foreign key to another model Y, there is a AddAnotherWidget for the related model. This widget is the original Select widget with a plus sign next to it. See https://github.com/Mediate18/Mediate/commit/342a476211dd1fa8b122ebfc24db6d1674743d9b.
+
+When clicking this plus sign a modal with a form for model Y opens. On submitting this form an Ajax POST request is send to add another instance of model Y. If successful the a new option is added to the Select widget of the model X form, containing the id and string representation of the new instance of model Y. See https://github.com/Mediate18/Mediate/commit/9f61eed28be75089bfc585d57c4036f1cc6a53b0#diff-3927e5915492d2d55982fc0fd135f165cb571321a663cebc7008bdd67bf781c1.
